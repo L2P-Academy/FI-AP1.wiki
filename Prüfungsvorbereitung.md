@@ -18,7 +18,36 @@ Ein Projekt ist ein **einmaliges** Vorhaben mit einem klaren Ziel sowie einem An
 
 ![grafik](https://github.com/user-attachments/assets/6927c623-b654-4783-a1dc-582b42ad62a4)
 
+Projekte sollten nach der SMART-Regel entwickelt werden. SMART steht für:
+
+* Spezifisch
+* Messbar
+* Akzeptiert
+* Realistisch
+* Terminiert
+
 ## Grundlagen 2
+
+A temporary organization that is created for the purpose of delivering one or more business products according to an agreed Business Case.
+
+Übersetzung:
+Eine temporäre Organisation, die zum Zweck der Lieferung eines oder mehrerer Produkte gemäß einem vereinbarten Geschäftsfall geschaffen wurde.
+
+Stakeholder:
+
+Personen oder Personengruppen, die ein berechtigtes Interesse am Verlauf und Ergebnis des Projekts haben. Dazu gehören:
+* Projektauftraggeber (B2B-Kunde)
+* Projektteam (z.B. Entwickler, Projektleiter, Teamleiter, Geschäftsführer, Mitarbeiter allg.)
+* Benutzer (z.B. Lagermitarbeiter, Verkäufer...)
+* Investoren bzw. Sponsoren
+* Externe Berater / Entwickler
+
+Projektphasen:
+1. Projektauftrag / Projektdefinition -> Machbarkeitsstudie
+2. Projektplanung -> Meilensteine, Gantt-Diagramm
+3. Projektdurchführung -> Gantt-Diagramm (Meilensteine - nicht in Musterlösung)
+4. Projektabschluss -> Abschlussbericht
+
 ## Grundlagen 3
 ## Gantt-Diagramm
 ## Netzplan

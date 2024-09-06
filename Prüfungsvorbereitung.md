@@ -80,8 +80,53 @@ Beispiel: Ticketsystem für Server bzw. Kunden
 * Überwachung: geeignete Werkzeuge/Software verwenden, z.B. checkMK, SolarWinds, Exchange Monitor, Zabbix, Cacti etc.
 
 ## Gantt-Diagramm
-## Netzplan
+
+* werden für die Darstellung komplexer Projekte verwendet
+* Unterteilung in zeitliche Blöcke mit Vorgängern
+* Blöcke können je nach Vorgänger parallel laufen
+* Pufferzeiten für unvorhersehbare Ereignisse sollten im Diagramm dargestellt sein
+* der kritische Pfad muss mittels einer durchgehenden Linie angegeben werden
+
+Eine Darstellung eines Projekts könnte wie folgt aussehen (Annahme: Zeitskala in Monaten):
+
+![grafik](https://github.com/user-attachments/assets/6718ef64-ebf1-4355-90e4-10a3b628c4a7)
+
+## Netzplan(-technik)
+
+* Abgrenzung zur NPT: verwendet mehrere Netzpläne (ggf. übereinander)
+* Netzplan: 
+* Weiterentwicklung des Gantt-Diagramms, grafische Darstellung einzelner Vorgänge und logischer Abhängigkeiten, die die zeitliche Anordnung und die Dauer beinhalten
+* ermöglicht die Berechnung von Anfangs- und Endzeitpunkten sowie die Kalkulation von Pufferzeiten
+* Allgemein - Methode zur genauen Ablaufplanung eines Projekts
+
+Vorgabe für Netzplanelemente:
+* ![grafik](https://github.com/user-attachments/assets/61352760-ef9f-40ad-91bc-fbc84611ae7e)
+
+Beispielaufgabe:
+* Vorplanung der Projektphasen erfolgt analog zum Gantt-Diagramm (siehe oben, Tabelle) 
+![grafik](https://github.com/user-attachments/assets/59a0d72c-bce1-4d6f-a37e-24dfec30ccf1)
+
 ## Wasserfallmodell
+![grafik](https://github.com/user-attachments/assets/e34875ff-e372-4997-ac9b-9888963f4455)
+* Dokumentation: Phasen müssen dokumentiert werden mittels Lasten- und Pflichtenheft
+* Lastenheft: Beschreibung der Funktionen einer Software
+* Pflichtenheft: Beschreibung, wie das Lastenheft umgesetzt wird (u.a. Bewertungen, Vorplanung usw.)
+* Lasten- und Pflichtenheft müssen thematisch übereinstimmen
+* wird im Normalfall vom Auftragnehmer bereitgestellt
+
+Top-Down-Methode:
+* Vorgehensweise -> **vom Allgemeinen zum Speziellen**
+* In der Praxis: Erst planen/entwerfen, dann einzelne Module umsetzen -> Wasserfallmodell verfolgt diesen Ansatz immer!
+
+Vor- und Nachteile des Modells:
+
+| Vorteile       | Nachteile      |
+| -------------- | -------------- |
+| Einfache Struktur | Inhalt Zeile 1 |
+| geringer Mgm.-Aufwand | Inhalt Zeile 2 |
+| Kalkulierbare Kosten | Inhalt Zeile 3 |
+| Kalkulierbare Kosten | Inhalt Zeile 3 |
+
 ## Agile Modelle
 ## SCRUM
 

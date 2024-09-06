@@ -122,10 +122,11 @@ Vor- und Nachteile des Modells:
 
 | Vorteile       | Nachteile      |
 | -------------- | -------------- |
-| Einfache Struktur | Inhalt Zeile 1 |
-| geringer Mgm.-Aufwand | Inhalt Zeile 2 |
-| Kalkulierbare Kosten | Inhalt Zeile 3 |
-| Kalkulierbare Kosten | Inhalt Zeile 3 |
+| Einfache Struktur | Geringe/keine Flexibilität |
+| geringer Mgm.-Aufwand | Keine Korrekturmöglichkeiten |
+| Konsequente Dokumentation | späte Einführung ins Projekt |
+| Leicht nachvollziehbar | Kunde nur geringfügig beteiligt (Anfang/Ende) |
+| Kalkulierbare Kosten | keine Details, zu grobe Struktur |
 
 ## Agile Modelle
 ## SCRUM

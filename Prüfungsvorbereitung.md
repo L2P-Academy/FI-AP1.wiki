@@ -28,6 +28,7 @@ Projekte sollten nach der SMART-Regel entwickelt werden. SMART steht für:
 
 ## Grundlagen 2
 
+PRINCE2 Definition:
 A temporary organization that is created for the purpose of delivering one or more business products according to an agreed Business Case.
 
 Übersetzung:

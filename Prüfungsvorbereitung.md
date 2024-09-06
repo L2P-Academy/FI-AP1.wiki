@@ -1,5 +1,17 @@
 # Fachkompetenz Projektmanagement
 
+Managementbereiche:
+
+* Qualitätsmanagement (Kennzahlen, Tests)
+* Kommunikationsmanagement (Wer mit wem?)
+* Risikomanagement (Welche Risiken, Wie viele Kosten?)
+* Integrationsmanagement (Wie? - Technisch, Organisatorisch)
+* Inhalts- und Umfangsmanagement (Was?)
+* Terminmanagement (Wann?)
+* Kostenmanagement (Wie viel, Wann?)
+* Personalmanagement (Wer? Wie viele?)
+* Beschaffungsmanagement (Was wird benötigt? - Materiell, Software etc.)
+
 ## Grundlagen 1
 ## Grundlagen 2
 ## Grundlagen 3

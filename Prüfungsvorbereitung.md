@@ -50,6 +50,35 @@ Projektphasen:
 4. Projektabschluss -> Abschlussbericht
 
 ## Grundlagen 3
+
+Was unterscheidet eine Stakeholderanalyse von einer Machbarkeitsstudie?
+
+Stakeholderanalyse:
+Ermittlung wesentlicher Ziele, die Motivation und die Einstellung der Stakeholder im Zusammenhang mit dem geplanten Projekt. Zweck: Frühzeitige Analyse/Erkennung von Komplikationen/Hindernissen -> Gegner des Projekts, Konflikte, Anträge, Umweltschutz usw. (Teil der Risikoanalyse)
+
+Machbarkeitsstudie:
+Umfassende Ermittlung von Machbarkeit des Projekts aus verschiedenen Perspektiven. Wirtschaftlichkeit und technische Gegebenheiten stehen hierbei im Fokus. Die Stakeholderanalyse ist neben der Risikoanalyse ein Bestandteil der Machbarkeitsstudie.
+Wirtschaftlichkeit: Die Einnahmen müssen die Ausgaben (ggf. deutlich) überschreiten.
+Technische Gegebenheiten: Anlagen, Materialien, **Server/Cloud**, technische Infrastruktur (Versionsverwaltung, Softwarelizenzen, allg. Hardware, technische Kommunikationswege)
+
+Risikoanalyse:
+Die Risikoanalyse hilft bei der Identifizierung potenzieller Probleme, die während eines Projekts oder Prozesses auftreten können.
+
+Die 5 Schritte des Risikomanagements:
+* Identifizierung
+* Analyse
+* Priorisieren
+* Behandlung
+* Überwachung
+
+Beispiel: Ticketsystem für Server bzw. Kunden
+* Identifizierung: Meldung eines Problems
+* Analyse: Schweregrad/Umfang (z.B. Verlangsamung, Totalausfall/Outage, Verbindungsprobleme, Cyberangriffe)
+* Priorisieren: Skala zum Schweregrad (meist 0-7 bei SysLog), Zuordnung
+* 0: Notfall/Emergency, 1: Alarm, 2: Kritisch/Critical, 3: Fehler/Error, 4: Warnung/Warning, 5: Hinweis/Hint, 6: Information, 7: Debug
+* Behandlung: Gegenmaßnahmen einleiten, Betroffene informieren
+* Überwachung: geeignete Werkzeuge/Software verwenden, z.B. checkMK, SolarWinds, Exchange Monitor, Zabbix, Cacti etc.
+
 ## Gantt-Diagramm
 ## Netzplan
 ## Wasserfallmodell

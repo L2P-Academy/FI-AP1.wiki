@@ -16,7 +16,7 @@ Managementbereiche:
 
 Ein Projekt ist ein **einmaliges** Vorhaben mit einem klaren Ziel sowie einem Anfangstermin und **festgelegtem** Endtermin.
 
-![grafik](https://github.com/user-attachments/assets/ca1a0b5f-3e1d-466e-8a71-1d4037241270)
+![grafik](https://github.com/user-attachments/assets/6927c623-b654-4783-a1dc-582b42ad62a4)
 
 ## Grundlagen 2
 ## Grundlagen 3

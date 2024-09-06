@@ -66,7 +66,9 @@
 ## Programmablaufplan – Refactoring
 ## Einordnung Datenbankaspekte
 ## Entity-Relationship-Diagramm
+
 ## SQL-Abfragen
+
 ## Softwareentwicklungsprozess
 ## Fehlersuche (Debugging)
 

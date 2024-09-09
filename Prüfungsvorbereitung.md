@@ -164,13 +164,75 @@ Begriffsklärung:
 
 # Fachkompetenz Qualitätsmanagement
 
+Definition: Systematische Planung und Steuerung von Prozessen/Abläufen (im Projekt), die dafür zuständig ist, die gewünschte Produkt- und Dienstleistungsqualität zu erreichen -> Teil des Managements. Dazu gehören alle organisatorischen Maßnahmen (Überwachung, Verbesserung, Qualitätsprüfung)
+
+Grundsätze:
+
+* Kundenorientierung
+* Verantwortlichkeit der Führung
+* Einbeziehung der beteiligten Personen
+* Prozessorientierter Ansatz
+* Kontinuierliche Verbesserung
+* Sachbezogener Entscheidungsfindungsansatz (Erst informieren, dann entscheiden)
+* Lieferantenbeziehungen zum gegenseitigen Nutzen (Langfristigkeit)
+
 ## Grundlagen 1
+* Qualitäts-Aspekte:
+![grafik](https://github.com/user-attachments/assets/e50f5123-9057-4a68-bdde-32f648a3bdea)
+
+* TQM: Total-Quality-Management
+* EFQM: European Foundation for Quality Management -> Verbindung zu ISO 9000, 9001, 9004
+
 ## Grundlagen 2
+
+![grafik](https://github.com/user-attachments/assets/cd0c8a05-507c-472b-9bce-85629ab5bc9b)
+
+* Qualität: Grad, in dem ein Satz inhärenter Merkmale eines Objekts Anforderungen erfüllt (ISO 9000, inhärent = "inneres/innewohnend")
+* DIN: Deutsche Institut für Normung
+* EN: Europäisches Normungsinstitut
+* ISO: International Organization for Standardization
+* IEC: International Electrotechnical Commission
+
+Allgemein: Vereinbarungen, die von Interessenten (z.B. Firmen, Institutionen, Bund usw.) getroffen werden und in einer Norm münden. Diese Normen können, müssen aber nicht verwendet werden (Ausnahmen bestehen!). Normalerweise erfolgt keine Strafverfolgung bei Nichteinhaltung.
+
 ## DIN EN ISO 9000ff.
+* 9000: Grundbegriffe der gesamten Norm, nennt Grundsätze des QM
+* 9001: Mindestanforderung an ein QM-System -> Grundlage für Zertifizierungen
+* 9004: Steuerung ("Lenken & Leiten") einer Organisation im Sinne eines nachhaltigen Erfolgs -> Anknüpfung an TQM
+
 ## Qualitätsmanagementsysteme
+
+![grafik](https://github.com/user-attachments/assets/cf704dd4-562f-4dd2-9370-15b97878f4cf)
+
 ## Total Quality Management
+
+* Allgemein: Umfasst alle Bereiche des Unternehmens
+
+* Total: Alle Abteilungen sind in den Prozess der QM eingebunden (z.B. Vertrieb, Marketing, Entwicklung, Finanzen, Design...) -> Verpflichtet, ihre Unternehmensabläufe zu verbessern und transparent zu gestalten, z.B. durch Dokumentation, Effizienzsteigerung, kurze Wege
+* Management: Betrifft Führungskräfte und verpflichtet diese, die Qualität durch Prüfung, Finanzierung, Schulung, Personalplanung etc. zu verbessern
+
 ## Softwarequalität
-## Barrierefreiheit
+
+Qualitätsmerkmale:
+* Funktionalität (Functionality): Angemessenheit, Interoperabilität, Sicherheit
+* Zuverlässigkeit (Reliability): Reife, Fehlertoleranz, Wiederherstellungsfähigkeit
+* Benutzbarkeit (Usability): Benutzerfreundliche Bedienung (Intuitiv), Erlernbarkeit, Verständlichkeit
+* Wartbarkeit (Maintainability): Änderungsmöglichkeiten, Analyse
+* Übertragbarkeit (Portability): Kompatibilität - z.B. auf mehreren Systemen, Austauschfähigkeit, Einfache Installation
+* Effizienz (Efficiency): Ressourcenverbrauch, Laufzeitverhalten, Wärmeentwicklung
+* Verfügbarkeit (Availability): Erreichbarkeit, Verhältnis von UpTime zu DownTime
+
+Möglichkeiten, die Qualität zu sichern (Softwareprojekt):
+* Modultests - Tests einzelner Module bzw. Komponenten, z.B. mit JUnit
+* Integrationstests - prüft einzelne Komponenten im Zusammenspiel
+* Systemtests - Belastungstests auf einem Testsystem, was die realistische Umgebung nachbildet (z.B. auch Installation, Bedienung...)
+* Abnahmetests - auch "User Acceptance Test" -> wird durch Key-User bzw. Auftraggeber durchgeführt
+
+## Barrierefreiheit (in der IT)
+
+* grundsätzliche Idee: uneingeschränkte/barrierefreie Gestaltung von Anwendungen (Richtlinie EU 2016/2102)
+* Nutzen: Websites, Programme, Betriebssysteme usw. sollten so gestaltet sein, dass Sie auch von Menschen mit Einschränkungen bedient werden können
+* Beispiele: Sprachassistenten bzw. Sprachsteuerung, einfache Bedienbarkeit, Schriftgröße, Schriftart, einfache Sprache im Text, einfache Navigation (z.B. ohne Maus), Bilder mit Tooltips bzw. Alternativtexten usw.
 
 # Fachkompetenz Datenschutz
 

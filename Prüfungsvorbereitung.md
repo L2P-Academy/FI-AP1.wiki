@@ -278,7 +278,7 @@ Prinzipien (7):
 
 ## Gefährdung der IT-Sicherheit
 
-1. Angriffsszenarien (Netzwerk)
+### 1. Angriffsszenarien (Netzwerk)
 * Man-in-the-Middle → Angreifer positioniert sich zwischen zwei „Parteien“ (z.B. Client/Server), Abfangen, Manipulation und Weiterleitung von Daten
 * Sniffer → Echtzeit-Überwachung von Netzwerkdaten (z.B. WireShark)
 * Phishing → Vortäuschen von seriösen Adressen/Websites, Nutzer wird bei Irreführung verleitet, persönliche Daten einzugeben
@@ -292,7 +292,7 @@ Prinzipien (7):
 * Social Engineering → Manipulation im sozialen Umfeld, um an sensible Informationen zu gelangen
 * APT-Angriffe (Advanced Persistent Threats) → geplanter Cyberangriff mit verschiedenen Methoden
 
-## Maßnahmen gegen Gefährdung der IT-Sicherheit
+### 2. Maßnahmen gegen Gefährdung der IT-Sicherheit (Netzwerk)
 * Man-in-the-Middle → Verschlüsselung, Abschirmung, SSL
 * Sniffer → SSL/HTTPS, SSH, Netzwerksegmentierung
 * Phishing / Pharming → Schulungen/Awareness, Filter, „Öffentliche“ Postausgangsserver, MFA (Multi-Faktor-Authentifizierung)
@@ -304,7 +304,7 @@ Prinzipien (7):
 * Brute Force→komplexe/starke Passwörter, MFA, Passwortcontainer, Anmeldeversuche begrenzen
 * Social Engineering → Awareness/Vorsicht
 
-2. Schadprogramme (Malware)
+### 3. Schadprogramme (Malware)
 * Spyware: Spionage-Software
 * Adware: Installation über Werbung
 * Virus: Meist unbemerktes Einschleusen von Schadcode (Parasit), befällt gezielt Systeme bzw. Software, kann sich reproduzieren
@@ -312,10 +312,44 @@ Prinzipien (7):
 * Trojaner: gibt sich als nützliches Programm aus, führt im Hintergrund schädliche Aktivitäten aus (Datensammlung, Standortdaten...)
 * Ransomware: verschlüsselt Daten auf Fremdsystemen und fordert Lösegeld zur Freigabe
 
+### 4. Gegenmaßnahmen (Schadprogramme)
+* Aktueller Virenscanner mit Phishing-Warnung installieren
+* nur vertrauenswürdige Quellen und Zertifikate verwenden
+* IT-Sicherheitsschulung
+* Firewall-Einstellungen prüfen
+
 ## IT-Grundschutz
+
+* offizielles Dokument (PDF) des BSI, welches Vorgaben für die IT-Sicherheit bietet
+* Kurzfassung: https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html
+* Umfangreiches Kompendium: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/Kompendium/IT_Grundschutz_Kompendium_Edition2023.pdf?__blob=publicationFile&v=4#download=1
+
 ## Schutzbedarfsfeststellung
+
+Nach folgenden Kriterien wird der Schutzbedarf festgestellt (Schutzziele):
+* Vertraulichkeit
+* Integrität
+* Verfügbarkeit
+Diese werden von "sehr niedrig" bis "sehr hoch" bewertet, je nach Verwendungszweck.
+
+* normal: Die Schadensauswirkungen sind begrenzt und überschaubar
+* sehr hoch: existentielle Bedrohung, katastrophales Ausmaß
+* sehr niedrig: kaum Schutzmaßnahmen notwendig
+
 ## IT-Sicherheitsgesetz
+
+* seit 2021 in Version 2.0 mit Verbesserungen des Sicherheitskonzepts
+
+Es beinhaltet die folgenden Bereiche:
+* Detektion & Abwehr
+* Cybersicherheit in Mobilfunknetzen
+* Verbraucherschutz
+* Sicherheit für Unternehmen
+* Zuständigkeit des BSI als nationale Behörde für Cybersicherheitszertifizierung (NCCA)
+
 ## Überblick IT-Sicherheit
+![grafik](https://github.com/user-attachments/assets/8b289c52-fb93-4e1f-8f93-789c110a4caf)
+
 ## Verschlüsselungsverfahren
 
 # Fachkompetenz IT-Systeme

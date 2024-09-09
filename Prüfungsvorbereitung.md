@@ -134,18 +134,33 @@ Vor- und Nachteile des Modells:
 * Ziel: Geschwindigkeit, Transparenz/Überblick, frühzeitige Auslieferung (z.B. Prototyp), Qualitätsverbesserung (schnelle Reaktionszeit), Selbstorganisation, Vermeidung von Verständnisproblemen, Flexible & nachvollziehbare Budget-Verteilung, Eingehen auf Kundenwünsche
 
 * Agile Methode:
-- Methode allg.: festgelegter Ablauf, der sich in der Vergangenheit bewährt hat
-- Agil: richtet sich nach den Prinzipien der agilen/flexiblen Softwareentwicklung (z.B. Extreme Programming (XP), Feature Driven Development, Pair Programming, Scrum, Kanban...)
+* Methode allg.: festgelegter Ablauf, der sich in der Vergangenheit bewährt hat
+* Agil: richtet sich nach den Prinzipien der agilen/flexiblen Softwareentwicklung (z.B. Extreme Programming (XP), Feature Driven Development, Pair Programming, Scrum, Kanban...)
 
 * Agiler Prozess: 
-- Prozess allg.: Eine Entwicklung über einen bestimmten Zeitraum, die ein Ergebnis liefert
-- Agil: Abstimmung mit dem Kunden wird vereinfacht, Vorstellung von Teilergebnissen, Schulung von Key-Usern im Projekt, Anwendung agiler Methoden
+* Prozess allg.: Eine Entwicklung über einen bestimmten Zeitraum, die ein Ergebnis liefert
+* Agil: Abstimmung mit dem Kunden wird vereinfacht, Vorstellung von Teilergebnissen, Schulung von Key-Usern im Projekt, Anwendung agiler Methoden
 
-
+Wichtige Stichwörter:
+* DevOps-Mentalität
+* CI/CD (Continous Integration/Continous Deliver bzw. Deployment)
+![grafik](https://github.com/user-attachments/assets/6581d44d-075c-46c8-b6e5-8de15204341d)
 
 ## SCRUM
+* Framework im Projektmanagement
+* Eigenschaften: schlanke Prozesse, schrittweise Entwicklung (Sprints), regelmäßiges Feedback, starke Zusammenarbeit im Team, klare Zuteilung von Aufgaben
+* Sprint: kurzer zeitlicher Abschnitt, in sich geschlossene Phase -> Wiederholung von Sprints bis das gewünschte Ergebnis vorliegt
 
+Vorteile:
+* siehe oben (Transparenz etc.)
+* Motivation (frühzeitiges Resultat)
+* durchgehende Verbesserungs- und Lernprozess auf beiden Seiten
+* hohe Usability durch Kundenfeedback
 
+Begriffsklärung:
+* Scrum Master: Einhaltung der Scrum-Regeln, Projektleitung
+* Product Owner: Verantwortlicher für das Endprodukt
+* Entwickler: Verantwortlich für die Funktionalität & Umsetzung der Kundenwünsche
 
 # Fachkompetenz Qualitätsmanagement
 

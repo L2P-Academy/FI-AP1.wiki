@@ -234,18 +234,84 @@ Möglichkeiten, die Qualität zu sichern (Softwareprojekt):
 * Nutzen: Websites, Programme, Betriebssysteme usw. sollten so gestaltet sein, dass Sie auch von Menschen mit Einschränkungen bedient werden können
 * Beispiele: Sprachassistenten bzw. Sprachsteuerung, einfache Bedienbarkeit, Schriftgröße, Schriftart, einfache Sprache im Text, einfache Navigation (z.B. ohne Maus), Bilder mit Tooltips bzw. Alternativtexten usw.
 
-# Fachkompetenz Datenschutz
+# Fachkompetenz Datenschutz & Datensicherheit
 
-## Grundlagen 1
-## Grundlagen 2
-## Grundlagen 3
+Datenschutz:
+* Schutz einer Person vor Beeinträchtigungen ihrer Privatsphäre durch unbefugte Erhebung, Weitergabe und Speicherung von Daten
+* nicht alle Daten dürfen erhoben werden (z.B. Religionszugehörigkeit, Gesundheitszustand/Schwangerschaft, Politischer Anschauung, Herkunft...)
+* wird gewährleistet durch: BGB, ArbSchG, JArbSchG, MuschG, DSGVO, BDSG, individuelle Datenschutzerklärung
+
+* DSGVO (EU): Datenschutzgrundverordnung - seit Mai 2018 regelt die DSGVO den Datenschutz zwischen Unternehmen/Organisationen und Privatpersonen
+* BDSG (Deutschland): Bundesdatenschutzgesetz - auch Datenschutzrecht genannt - sind Anweisungen, wie personenbezogene Daten verarbeitet werden dürfen
+
+Welche Rechte lassen sich hieraus ableiten?
+Recht auf:
+* -> Schutz (allgemein)
+* **Auskunft**
+* **Berichtigung**
+* **Löschung**
+* Verarbeitungsbeschränkung
+* Widerspruch der Verarbeitung / Widerruf der Einwilligung
+* Datenübertragbarkeit
+* zweckgebundene Verarbeitung
+
+-> Allgemein gibt das Grundgesetz, Art. 2 Abs. 1 das Recht auf informationelle Selbstbestimmung
+
+Prinzipien (7): 
+* Rechtmäßigkeit
+* Zweckbindung
+* Datenminimierung
+* Richtigkeit
+* Speicherbegrenzung
+* Integrität und Vertraulichkeit
+* Rechenschaftspflicht
+
 ## Standard-Datenschutzmodell
+
+![grafik](https://github.com/user-attachments/assets/eb73de87-f2f7-4e9e-8f0b-50482b2f041d)
+
 ## Kontaktformular
+
+![grafik](https://github.com/user-attachments/assets/663dd4fb-b9a6-4496-9369-2b49f81409bc)
 
 # Fachkompetenz IT-Sicherheit
 
 ## Gefährdung der IT-Sicherheit
+
+1. Angriffsszenarien (Netzwerk)
+* Man-in-the-Middle → Angreifer positioniert sich zwischen zwei „Parteien“ (z.B. Client/Server), Abfangen, Manipulation und Weiterleitung von Daten
+* Sniffer → Echtzeit-Überwachung von Netzwerkdaten (z.B. WireShark)
+* Phishing → Vortäuschen von seriösen Adressen/Websites, Nutzer wird bei Irreführung verleitet, persönliche Daten einzugeben
+* Pharming: Weiterentwicklung von Phishing, Manipulation von DNS-Daten
+* Vishing (Voice Phishing) → Anrufe mit dem Ziel, gezielt persönliche Daten zu erhalten
+* SQL Injection (SQLi) → bösartige SQL-Query, die meist von einer Webanwendung in eine Datenbank eingefügt wird
+* Dos/DDoS → verteilter Angriff mit dem Ziel der Netzwerküberlastung von (meist) mehreren Standorten)
+* Zero-Day Exploits → Angriffe auf unbekannte Sicherheitslücken (z.B. Anwendungen, OS, ...)
+* Ransomware → Malware, die den Zugriff auf Daten, Systeme/Server blockiert und Lösegeld o.ä. für Freigabe fordert
+* Brute Force → Massenhaftes Eingeben von Passwörtern, automatisiert
+* Social Engineering → Manipulation im sozialen Umfeld, um an sensible Informationen zu gelangen
+* APT-Angriffe (Advanced Persistent Threats) → geplanter Cyberangriff mit verschiedenen Methoden
+
 ## Maßnahmen gegen Gefährdung der IT-Sicherheit
+* Man-in-the-Middle → Verschlüsselung, Abschirmung, SSL
+* Sniffer → SSL/HTTPS, SSH, Netzwerksegmentierung
+* Phishing / Pharming → Schulungen/Awareness, Filter, „Öffentliche“ Postausgangsserver, MFA (Multi-Faktor-Authentifizierung)
+* Vishing (Voice Phishing) → Schulungen/Awareness, nicht reagieren
+* SQL Injection (SQLi) → Eingabevalidierung, Prepared Statements
+* Dos/DDoS → Traffic-Monitoring, Rate Limiting, Content Delivery Networks (CDN)
+* Zero-Day Exploits → Patchen/Updaten, Intrusion Detection Systeme (IDS), Testing
+* Ransomware → Anti-Malware-Software, Updates, Backups
+* Brute Force→komplexe/starke Passwörter, MFA, Passwortcontainer, Anmeldeversuche begrenzen
+* Social Engineering → Awareness/Vorsicht
+
+2. Schadprogramme (Malware)
+* Spyware: Spionage-Software
+* Adware: Installation über Werbung
+* Virus: Meist unbemerktes Einschleusen von Schadcode (Parasit), befällt gezielt Systeme bzw. Software, kann sich reproduzieren
+* Wurm: ähnlich zu Virus, aber ohne andere Dateien oder den Bootsektor einzubeziehen
+* Trojaner: gibt sich als nützliches Programm aus, führt im Hintergrund schädliche Aktivitäten aus (Datensammlung, Standortdaten...)
+* Ransomware: verschlüsselt Daten auf Fremdsystemen und fordert Lösegeld zur Freigabe
+
 ## IT-Grundschutz
 ## Schutzbedarfsfeststellung
 ## IT-Sicherheitsgesetz

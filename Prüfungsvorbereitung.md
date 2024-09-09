@@ -128,8 +128,24 @@ Vor- und Nachteile des Modells:
 | Leicht nachvollziehbar | Kunde nur geringfügig beteiligt (Anfang/Ende) |
 | Kalkulierbare Kosten | keine Details, zu grobe Struktur |
 
-## Agile Modelle
+## Agile Modelle / Agile Softwareentwicklung
+
+* allgemein: einfach, übersichtlich, beweglich, unbürokratisch, flache Hierarchien, "flexibel"
+* Ziel: Geschwindigkeit, Transparenz/Überblick, frühzeitige Auslieferung (z.B. Prototyp), Qualitätsverbesserung (schnelle Reaktionszeit), Selbstorganisation, Vermeidung von Verständnisproblemen, Flexible & nachvollziehbare Budget-Verteilung, Eingehen auf Kundenwünsche
+
+* Agile Methode:
+- Methode allg.: festgelegter Ablauf, der sich in der Vergangenheit bewährt hat
+- Agil: richtet sich nach den Prinzipien der agilen/flexiblen Softwareentwicklung (z.B. Extreme Programming (XP), Feature Driven Development, Pair Programming, Scrum, Kanban...)
+
+* Agiler Prozess: 
+- Prozess allg.: Eine Entwicklung über einen bestimmten Zeitraum, die ein Ergebnis liefert
+- Agil: Abstimmung mit dem Kunden wird vereinfacht, Vorstellung von Teilergebnissen, Schulung von Key-Usern im Projekt, Anwendung agiler Methoden
+
+
+
 ## SCRUM
+
+
 
 # Fachkompetenz Qualitätsmanagement
 

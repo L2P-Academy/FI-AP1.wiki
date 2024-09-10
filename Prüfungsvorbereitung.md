@@ -378,7 +378,7 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 
 ## Datensicherungskonzept
 
-### Vollständige Datensicherung/Vollsicherung (Full Backup), auch Vollsicherung
+### Vollständige Datensicherung/Vollsicherung (Full Backup)
 * Speicherung der kompletten Daten (ganzer Datenträger oder auch Ordner/Verzeichnisse)
 
 ### Differenzielle Datensicherung (Differential Backup)

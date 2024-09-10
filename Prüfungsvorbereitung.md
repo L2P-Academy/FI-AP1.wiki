@@ -274,7 +274,7 @@ Prinzipien (7):
 
 ![grafik](https://github.com/user-attachments/assets/663dd4fb-b9a6-4496-9369-2b49f81409bc)
 
-# Fachkompetenz IT-Sicherheit
+# Fachkompetenz IT-Sicherheit 
 
 ## Gefährdung der IT-Sicherheit
 
@@ -356,7 +356,7 @@ Es beinhaltet die folgenden Bereiche:
 * Ver- und Entschlüsselung verwendet denselben (geheimen/privaten) Schlüssel
 * Daten werden mit diesem ver- **und** entschlüsselt
 * Verfahren ist sicher, so lange der Schlüssel geheim bleibt (d.h. nur den Partnern bekannt ist)
-* Bsp.: **AES**, DES, 3DES, **Blowfish**, **Twofish** (AES), **Serpent** (AES), **One-Time-Pad** (quantensicher), **OpenPGP** ("Pretty Good Privacy"), etc.
+* Bsp.: **AES** (Advanced-Encryption-Standard), DES, 3DES, **Blowfish** (AES), **Twofish** (AES), **Serpent** (AES), **One-Time-Pad** (quantensicher), **OpenPGP** ("Pretty Good Privacy"), etc.
 * Anwendungsgebiete:
 * AES - Datenspeicherung, VPNs, drahtlose Netzwerke
 * Twofish - Datenspeicherung, VPNs
@@ -377,6 +377,30 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 # Fachkompetenz IT-Systeme
 
 ## Datensicherungskonzept
+
+### Vollständige Datensicherung/Vollsicherung (Full Backup), auch Vollsicherung
+* Speicherung der kompletten Daten (ganzer Datenträger oder auch Ordner/Verzeichnisse)
+
+### Differenzielle Datensicherung (Differential Backup)
+* Vergleich der veränderten Daten mit der Vollsicherung, nur veränderte Daten werden gesichert
+* benötigt für Rekonstruktion ebenfalls die Vollsicherung
+* ![grafik](https://github.com/user-attachments/assets/811c9b10-b2e6-4efe-839d-d256df223e5a)
+
+
+### Inkrementelle Datensicherung (Incremental Backup)
+* wie differenzielle Sicherung, mit Besonderheiten
+* -> sichert nur Daten, die sich seit der Vollsicherung **und** den anschließenden differenziellen Sicherungen verändert hat
+* schnellste Form der Datensicherung, insbesondere **für kleine Änderungen**
+* benötigt für Rekonstruktion die Vollsicherung und alle inkrementellen Sicherungen danach
+* ![grafik](https://github.com/user-attachments/assets/ad9a42e4-d420-42c7-97dc-2e07aa5a7290)
+
+### Cloud-Backup
+* externe Sicherung in einem Cloud-Speicher (wenn gewünscht, dann lokale Gesetze beachten!)
+
+### Snapshots (nicht zwingend prüfungsrelevant)
+* Momentaufnahmen eines Datenzustands, häufig in Virtualisierungsumgebungen verwendet
+* häufig für Testdaten in der Entwicklung verwendet, z.B. Datenbanken
+
 ## Konzeption einer IT-Ausstattung
 ## Installation von Hardware
 ## Beratung in IT-Grundlagen

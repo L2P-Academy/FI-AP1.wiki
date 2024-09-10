@@ -432,9 +432,29 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * Parallele Datenübertragung: nebeneinander angeordnete Leitungen, die parallel einzelne Bits übertragen können, oftmals 8 Stück = 1 Byte
 * Schwierigkeiten: Höhere Verluste durch lange Leitungen (steigender Widerstand) -> fehlerhafte Bits entstehen -> "Übersprechen"
 * Serielle Datenübertragung: eine Leitung -> ein Bit nach dem anderen, geringere Fehleranfälligkeit, fehlerkorrigierende Algorithmen sind anwendbar
+* Schwierigkeiten: Bandbreite/Geschwindigkeit ist beschränkt, Latenzen sind ggf. höher -> Ausnahme ist USB/Flash
+
+## Umrechnung von Datenformaten
+* Daten können in verschiedenen Einheiten angegeben und umgerechnet werden, z.B. KiB, MiB, GiB (2er Potenzen)... sowie kB, MB, GB ("glatte Zahlen")...
+### Beispiel 1: 
+* 12 GiB (GibiByte) Daten
+* Frage: Welche Upload-Leistung wird über das Internet benötigt, um die Datenübertragun **in 2h** zu erledigen?
+* Lösung:
+* Schritt 1: Umrechnung der Einheiten in Basis-Einheiten (Bit, Sekunden)
+*            Berechnung Größe: 12 * 1024 * 1024 * 1024 * 8 [GiB] = 103.079.215.104 Bit
+*            Berechnung Zeit: 2 * 60 * 60 = 7200 s
+* Schritt 2: Berechnung der Daten pro Zeiteinheit
+*            103.079.215.104 Bit / 7200 s = 14.316.557 Bit/s -> ca. 14.317 kbit/s
+* Schritt 3: Einordnung in die entsprechende Bandbreite des Anschlusses:
+*            VDSL50:
+*            VDSL50:
+
+
 
 
 ## Beratung in IT-Grundlagen
+
+
 ## Beratung zu Dateiformaten und Codes
 ## Einsatz von Cloud Computing
 ## Virtualisierung

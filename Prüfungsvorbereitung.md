@@ -350,19 +350,29 @@ Es beinhaltet die folgenden Bereiche:
 ## Überblick IT-Sicherheit
 ![grafik](https://github.com/user-attachments/assets/8b289c52-fb93-4e1f-8f93-789c110a4caf)
 
-## Verschlüsselungsverfahren
+## Verschlüsselungsverfahren (Kryptographie)
 
 ### Symmetrische Verschlüsselung
 * Ver- und Entschlüsselung verwendet denselben (geheimen/privaten) Schlüssel
 * Daten werden mit diesem ver- **und** entschlüsselt
 * Verfahren ist sicher, so lange der Schlüssel geheim bleibt (d.h. nur den Partnern bekannt ist)
-* Bsp.: **AES**, DES, 3DES, **Blowfish**, **One-Time-Pad** (quantensicher), **OpenPGP** ("Pretty Good Privacy"), etc.
+* Bsp.: **AES**, DES, 3DES, **Blowfish**, **Twofish** (AES), **Serpent** (AES), **One-Time-Pad** (quantensicher), **OpenPGP** ("Pretty Good Privacy"), etc.
+* Anwendungsgebiete:
+* AES - Datenspeicherung, VPNs, drahtlose Netzwerke
+* Twofish - Datenspeicherung, VPNs
+* Serpent - Datenübertragung und -speicherung
 
 ### Asymmetrische Verschlüsselung
 * 2 geteilte Schlüssel (privat & öffentlich)
 * öffentlicher Schlüssel ist "frei" und muss nicht geheim bleiben -> Verschlüsselung
 * privater Schlüssel muss geheim bleiben -> Entschlüsselung
-* Bsp.: RSA, **Diffie-Hellman-Merkle**, **OpenPGP**, DSA ("Digital Signature Algorithm")
+* Bsp.: RSA, **Diffie-Hellman-Merkle**, **OpenPGP**, DSA ("Digital Signature Algorithm"), **ECC** (Elliptic Curve Cryptography)
+* Anwendungsgebiete: 
+* ECC - Schlüsselaustausch in modernen Protokollen wie TLS (HTTPS)
+* Diffie-Hellman-Merkle - VPNs und TLS
+* OpenPGP - E-Mail-Verschlüsselung, digitale Signaturen -> eindeutige Zuordnung von Schlüsseln zu Personen
+
+Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symmetrisches als auch asymmetrische Verfahren
 
 # Fachkompetenz IT-Systeme
 

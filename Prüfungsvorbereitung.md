@@ -401,6 +401,14 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * Momentaufnahmen eines Datenzustands, häufig in Virtualisierungsumgebungen verwendet
 * häufig für Testdaten in der Entwicklung verwendet, z.B. Datenbanken
 
+### Revisionssicherheit
+* Vollständigkeit
+* Unveränderbarkeit (Änderung bzw. Fälschung)
+* Sicherung vor Verlust (z.B. Diebstahl/Angriff, technische Fehlfunktion, Beschädigung, Havarie)
+* Nutzung nur durch Berechtigte
+* Dokumentation des Verfahrens (lückenlose Nachvollziehbarkeit)
+* Rechtssicherheit & Vertrauenswürdigkeit (Datenintegrität)
+
 ## Konzeption einer IT-Ausstattung
 ## Installation von Hardware
 ## Beratung in IT-Grundlagen

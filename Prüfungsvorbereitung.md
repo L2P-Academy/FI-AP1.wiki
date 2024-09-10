@@ -438,22 +438,38 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * Daten können in verschiedenen Einheiten angegeben und umgerechnet werden, z.B. KiB, MiB, GiB (2er Potenzen)... sowie kB, MB, GB ("glatte Zahlen")...
 ### Beispiel 1: 
 * 12 GiB (GibiByte) Daten
-* Frage: Welche Upload-Leistung wird über das Internet benötigt, um die Datenübertragun **in 2h** zu erledigen?
+* Frage: **Welche Upload-Leistung** wird über das Internet benötigt, um die Datenübertragung **in weniger als 2h** zu erledigen?
 * Lösung:
 * Schritt 1: Umrechnung der Einheiten in Basis-Einheiten (Bit, Sekunden)
 *            Berechnung Größe: 12 * 1024 * 1024 * 1024 * 8 [GiB] = 103.079.215.104 Bit
 *            Berechnung Zeit: 2 * 60 * 60 = 7200 s
 * Schritt 2: Berechnung der Daten pro Zeiteinheit
-*            103.079.215.104 Bit / 7200 s = 14.316.557 Bit/s -> ca. 14.317 kbit/s
-* Schritt 3: Einordnung in die entsprechende Bandbreite des Anschlusses:
-*            VDSL50:
-*            VDSL50:
+*            103.079.215.104 Bit / 7200 s = 14.316.557 Bit/s -> ca. 14317 kbit/s (benötigte Datenübertragungsrate!)
+* Schritt 3: Einordnung in die entsprechende Bandbreite des Anschlusses (je nach Aufgabenstellung):
+*            VDSL50: max. 50 Mbit/s DL, 10 Mbit/s UL
+*            ->   VDSL100: max. 100 Mbit/s DL, 40 Mbit/s UL
+*            VDSL250: max. 250 Mbit/s DL, 50 Mbit/s UL
 
+### Beispiel 2: 
+* 128 MiB (MibiByte) Daten
+* Frage: **Welche Upload-Leistung** wird über das Internet benötigt, um die Datenübertragung **in weniger als 3h** zu erledigen?
+* Lösung:
+* Umrechnung der Einheiten in Basis-Einheiten (Bit, Sekunden)
+* Umrechnung in Bit: 128 * 1024 * 1024 * 8 = 1.073.741.824 Bit
+* Umrechnung der Zeit in s: 3 * 60 * 60 = 10800 s
+* 1.073.741.824 Bit / 10800 s = 99420 Bit/s -> 99,42 kbit/s (benötigte Datenübertragungsrate!)
+* VDSL50: max. UL = 10Mbit/s -> ausreichend
 
-
+### Beispiel 3:
+* Anderer Sachverhalt: Datenübertragung über ein lokales Netzwerk, mit festgelegter Übertragungsrate und Datenmenge
+* 8 GB Film sollen über das Netzwerk übertragen werden (Datei-Export/Import)
+* Bandbreite im lokalen Netzwerk (DL = UL): 300 MBit/s
+* Frage: **Wie lange dauert** die Datenübertragung von einem Gerät an das andere?
+* Berechnung: 
+* 8 GB = 8000 MByte * 8 = 64000 MBit
+* 64000 MBit / 300 MBit/s = 213,3 s = 3,56 min.
 
 ## Beratung in IT-Grundlagen
-
 
 ## Beratung zu Dateiformaten und Codes
 ## Einsatz von Cloud Computing

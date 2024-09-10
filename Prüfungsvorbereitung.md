@@ -352,6 +352,18 @@ Es beinhaltet die folgenden Bereiche:
 
 ## Verschlüsselungsverfahren
 
+### Symmetrische Verschlüsselung
+* Ver- und Entschlüsselung verwendet denselben (geheimen/privaten) Schlüssel
+* Daten werden mit diesem ver- **und** entschlüsselt
+* Verfahren ist sicher, so lange der Schlüssel geheim bleibt (d.h. nur den Partnern bekannt ist)
+* Bsp.: **AES**, DES, 3DES, **Blowfish**, **One-Time-Pad** (quantensicher), **OpenPGP** ("Pretty Good Privacy"), etc.
+
+### Asymmetrische Verschlüsselung
+* 2 geteilte Schlüssel (privat & öffentlich)
+* öffentlicher Schlüssel ist "frei" und muss nicht geheim bleiben -> Verschlüsselung
+* privater Schlüssel muss geheim bleiben -> Entschlüsselung
+* Bsp.: RSA, **Diffie-Hellman-Merkle**, **OpenPGP**, DSA ("Digital Signature Algorithm")
+
 # Fachkompetenz IT-Systeme
 
 ## Datensicherungskonzept

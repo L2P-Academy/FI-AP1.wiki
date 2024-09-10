@@ -410,7 +410,30 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * Rechtssicherheit & Vertrauenswürdigkeit (Datenintegrität)
 
 ## Konzeption einer IT-Ausstattung
+* stationärer, leistungsorientierter Einsatz: Desktop-PCs
+* mobiler Einsatz: Laptops (leistungsfähige Modelle), Tablets (nur für Präsentationszwecke)
+
+### Beispielaufgabe (Nutzwertanalyse von IT-Arbeitsplätzen)
+* Nutzwertanalyse beschreibt gewichtete Kriterien, die Entscheidungen erleichtern
+* Gewichtung erfolgt z.B. nach: Leistungsfähigkeit (20%), Wirtschaftlichkeit (50%), Erweiterbarkeit (15%), Zukunftsfähigkeit(15%)
+* ![grafik](https://github.com/user-attachments/assets/cfbef40b-3f77-4a72-bf5f-cd13c6a77c89)
+* Berechnung:
+* Desktop: 20 * 10 = 200, 50 * 6 = 300, 15 * 10 = 150, 15 * 5 = 75 -> Summe aus allen Punkten: 200 + 300 + 150 + 75 = 725
+
+### Wichtige Begriffe
+* Open Source: freier Zugriff/öffentlicher Zugang zum Quellcode - je nach Lizenz frei verwendbar, veränderbar und sogar verkäuflich -> kann zu einem "eigenen Produkt" verändert werden
+* GNU/GPL: **General Public License - Lizenzmodell**, dass den Nutzern die Möglichkeit bietet, **Software zu nutzen, zu ändern und zu verbreiten** - aber immer unter gleichen Lizenzbedingungen -> Bsp.: kommerzielle Nutzung möglich, aber nur unter den selben Bedingungen (-> keine proprietäre Lizenz usw.)
+* Public Domain: frei verwendbar, ohne Urheberrechte -> untypisch im deutschsprachigen Raum, hierzulande: "Gemeinfreiheit"
+* OEM: Original Equipment Manufacturer (Erstausstatter) -> häufig kein direkter Verkauf dieser Software, nur in Kombination mit anderen Produkten, wie z.B. Hardware, Zubehör wie Kameras, Beleuchtung..., oft keine direkte Trennung möglich
+* EULA (International): End-User-License-Agreement = Endbenutzer-Lizenzvereinbarung -> regelt Rechte und Pflichten zwischen Endbenutzer und Unternehmen, meist am Anfang der Installation, Parallelen zu den AGB (Deutschland)
+* AGB dürfen sich nicht benachteiligend, d.h. über rechtliche Vorschriften hinaus auswirken
+
 ## Installation von Hardware
+* Parallele Datenübertragung: nebeneinander angeordnete Leitungen, die parallel einzelne Bits übertragen können, oftmals 8 Stück = 1 Byte
+* Schwierigkeiten: Höhere Verluste durch lange Leitungen (steigender Widerstand) -> fehlerhafte Bits entstehen -> "Übersprechen"
+* Serielle Datenübertragung: eine Leitung -> ein Bit nach dem anderen, geringere Fehleranfälligkeit, fehlerkorrigierende Algorithmen sind anwendbar
+
+
 ## Beratung in IT-Grundlagen
 ## Beratung zu Dateiformaten und Codes
 ## Einsatz von Cloud Computing

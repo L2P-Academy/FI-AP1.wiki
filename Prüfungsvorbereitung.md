@@ -485,12 +485,37 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 4. Übersichtstabelle
 * Verbindung zwischen Hexadezimal, Dual und Dezimal
 
-| Hexadezimal    | Dual           | Dezimal        |
+| Hexadezimal    | Dual (8 4 2 1) | Dezimal        |
 | -------------- | -------------- | -------------- |
 | 0              | 0 0 0 0        | 00             |
-| 1              | 0 0 0 0        | 01             |
-| 2              | 0 0 0 0        | 02             |
-| 2              | 0 0 0 0        | 02             |
+| 1              | 0 0 0 1        | 01             |
+| 2              | 0 0 1 0        | 02             |
+| 3              | 0 0 1 1        | 03             |
+| -------------- | -------------- | -------------- |
+| 4              | 0 1 0 0        | 04             |
+| 5              | 0 1 0 1        | 05             |
+| 6              | 0 1 1 0        | 06             |
+| 7              | 0 1 1 1        | 07             |
+| -------------- | -------------- | -------------- |
+| 8              | 1 0 0 0        | 08             |
+| 9              | 1 0 0 1        | 09             |
+| A              | 1 0 1 0        | 10             |
+| B              | 1 0 1 1        | 11             |
+| -------------- | -------------- | -------------- |
+| C              | 1 1 0 0        | 12             |
+| D              | 1 1 0 1        | 13             |
+| E              | 1 1 1 0        | 14             |
+| F              | 1 1 1 1        | 15             |
+* mittig: Darstellung in halben Bytes (4 Bit/4 binäre Stellen)
+* Berechnungsbeispiel: 1 1 0 1 -> Dezimal = 2^3 * 1 + 2^2 * 1 + 2^1 * 0 + 2^0 * 1 = 13
+* Aufgabe aus dem Buch (2.5.4, Aufg. 2): 
+* Dualzahl: 1100 1011 = 2^7 * 1 + 2^6 * 1 + 2^5 * 0 + 2^4 *0 + 2^3 * 1 + 2^2 *0 + 2^1 *1 + 2^0 * 1 = 203
+* Zweierpotenzen, die leicht zu merken sind: 
+* 2^2 = 4 (wie 2*2)
+* 2^4 = 16 (wie 4^2 = 4*4)
+* 2^6 = **6**4
+* 2^10 = **10**24
+
 
 
 ## Beratung zu Dateiformaten und Codes

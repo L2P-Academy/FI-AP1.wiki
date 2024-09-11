@@ -561,16 +561,80 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * XOR (beide Eingänge unterschiedlich)
 * NOT (Inverter/kehrt Signale um)
 
-### Schaltalgebra
-* 
-
+### Schaltalgebra (Logikfunktion)
+* ![grafik](https://github.com/user-attachments/assets/6ec9ea7f-ced6-4ffe-aa80-bad6553fd16c)
+* Einordnung der Logikgatter:
+* 2x AND
+* 1x NOT
+* 1x NOR
+* Logikfunktion angeben:
+* Ausgang = NICHT((A UND NICHT B) ODER (B UND C))
+* Z = ~ ((A * ~B) + (B * C))
+* Beispiel: A = 0, B = 1, C = 0
+* Z = ~ ((0 * 0) + (1 * 0))
+* Z = ~ (0 + 0)
+* Z = ~ 0 = 1
 
 ## Beratung zu Dateiformaten und Codes
+### Dateiformate
+* Word-Dateien: DOCX
+* Bilddaten ohne Verlust: TIFF, RAW
+* Strukturierte Datenspeicherung: CSV, XML (Speicherung in Nodes), JSON
+* Plattformunabhängige Speicherung: PDF, TXT
+* Excel-Dateien: XLSX
+* Open-Office-Dokumente: ODT
+* Bilddateien ohne Verlust/ohne Hintergrund: PNG
+* Komprimierte Audio- und Videodateien: MP4, WMV, AVI
+* Speicherung von Bilddaten mit Verlusten: JPG
+* Open-Office-Präsentationen: ODP
+* Dateiformat zur Speicherung von Vektor-Dateien: SVG
+
+### Beispiel Pixelberechnung:
+* Foto: 30 x 18 cm
+* Auflösung: 300 ppi (Pixel per Inch)
+* Farbtiefe: 24 Bit
+* Gesucht: Speicherbedarf in MiB
+* Lösung: 
+* Schritt 1: Umrechnung der Längeneinheiten -> 30 cm = 11,81", 18 cm = 7,09"
+* Schritt 2: 11,81" * 300 ppi = 3543 px
+* Schritt 3: 7,09" * 300 ppi = 2127 px
+* Schritt 4: 3543 * 2127 = 7535961 px (Gesamtanzahl der Pixel)
+* Schritt 5: Farbtiefe (pro Pixel) verwenden -> 7535961 px * 24Bit/px = 180863064 Bit / 8 / 1024 / 1024 = 21,56 MiB
+
+### Codes/Codierung
+* UTF-8, -16, -32 (normalerweise Anzahl der Bits)
+
 ## Einsatz von Cloud Computing
+* Cloud allgemein: bei Zentralisierung ein stark gefährdetes Angriffsziel
+* bei ausländischen Anbietern: Datenschutz ggf. nicht einhaltbar
+* Gefahr des Zugriffs durch Dritte von Außen (Kontrolle wird erschwert)
+* Cloud Computing: Bereitstellen von Rechenleistung über Cloud-Services (AWS, MS Azure, GCP)
+* Cloud Storage: Bereitstellen von Speicherplatz über Cloud-Services (Google Drive, Dropbox, OneDrive)
+* Nutzungsmodelle: Infrastructure/Software/Platform as a Service (IaaS, SaaS, PaaS)
+* in der Prüfung: Vor- und Nachteile kennen
+
 ## Virtualisierung
+* virtuelle Ebene, meist Software, die i.d.R. zwischen Hardware und Betriebssystem liegt
+* Beispiele: Oracle VirtualBox, VMWare, Hyper-V, speziell bei Java: JVM
+* es kann fast alles virtualisiert werden, darunter: Netzwerke, Festplatten, Desktop, Server...
+* Grund: Isolation, bessere Ressourcenplanung, Sicherheit, Testumgebungen/Lernumgebungen, Skalierbarkeit, Flexibilität
+
 ## Schutzmaßnahmen nach DIN VDE 100-410
+* wichtigste Norm für die Errichtung elektrischer Niederspannungsanlagen
+* beschreibt die Schutzmaßnahmen gegen elektrische Schläge
+* ![grafik](https://github.com/user-attachments/assets/b0b0d57b-a6db-4589-9681-89da77b1d108)
+
 ## Betriebssysteme
-## Schnittstellen
+* Einordnung von OS (Operating Systems) je nach Einsatzbereich
+* Desktop-PCs: Windows, Mac OS, Linux
+* Server: Windows Server, Linux Server
+* Mobile: iOS, Android, Windows, HarmonyOS (Huawei)
+
+## Schnittstellen (= Hardwareanschlüsse)
+* ![grafik](https://github.com/user-attachments/assets/3270937d-7a15-47c2-bb2f-aa37775041e2)
+* Prüfungsrelevant: Einordnung der Anschlüsse nach Bildschirmauflösung und Soundübertragung (J/N)
+* Datenübertragungsraten von USB-Anschlüssen anwenden/berechnen
+
 ## Industrie 4.0
 ## Anwendungssysteme
 ## Prozessoren und Speicher

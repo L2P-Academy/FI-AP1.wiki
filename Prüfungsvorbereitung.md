@@ -469,7 +469,27 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * 8 GB = 8000 MByte * 8 = 64000 MBit
 * 64000 MBit / 300 MBit/s = 213,3 s = 3,56 min.
 
-## Beratung in IT-Grundlagen
+## Beratung in IT-Grundlagen (Zahlensysteme)
+
+1. Dezimal ("standardisiertes Zahlensystemen im Alltag")
+* normale Zahlen, fortlaufend
+* 0, 1, 2, 3...
+
+2. Binär (Dualsystem)
+* nur 0 und 1 ("off / on")
+* 16, 64, 512, 1024, 2048...
+
+3. Hexadezimal
+* basiert auf **16 Werten** von 0-9 (wie Dezimal) und A-F
+
+4. Übersichtstabelle
+* Verbindung zwischen Hexadezimal, Dual und Dezimal
+
+| Hexadezimal    | Dual           | Dezimal        |
+| -------------- | -------------- | -------------- |
+| 0              | 0 0 0 0        | 00             |
+| 0              | 0 0 0 0        | 00             |
+| 0              | 0 0 0 0        | 00             |
 
 ## Beratung zu Dateiformaten und Codes
 ## Einsatz von Cloud Computing

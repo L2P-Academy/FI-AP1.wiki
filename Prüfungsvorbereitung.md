@@ -507,14 +507,53 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 | E              | 1 1 1 0        | 14             |
 | F              | 1 1 1 1        | 15             |
 * mittig: Darstellung in halben Bytes (4 Bit/4 binäre Stellen)
-* Berechnungsbeispiel: 1 1 0 1 -> Dezimal = 2^3 * 1 + 2^2 * 1 + 2^1 * 0 + 2^0 * 1 = 13
-* Aufgabe aus dem Buch (2.5.4, Aufg. 2): 
-* Dualzahl: 1100 1011 = 2^7 * 1 + 2^6 * 1 + 2^5 * 0 + 2^4 *0 + 2^3 * 1 + 2^2 *0 + 2^1 *1 + 2^0 * 1 = 203
 * Zweierpotenzen, die leicht zu merken sind: 
 * 2^2 = 4 (wie 2*2)
 * 2^4 = 16 (wie 4^2 = 4*4)
 * 2^6 = **6**4
 * 2^10 = **10**24
+
+### Beispielaufgaben
+* Berechnungsbeispiel: 1 1 0 1 -> Dezimal = 2^3 * 1 + 2^2 * 1 + 2^1 * 0 + 2^0 * 1 = 13
+* Aufgabe aus dem Buch (2.5.4, Aufg. 2): 
+* Bsp. Dualzahl zu Dezimal: 1100 1011 = 2^7 * 1 + 2^6 * 1 + 2^5 * 0 + 2^4 *0 + 2^3 * 1 + 2^2 *0 + 2^1 *1 + 2^0 * 1 = 203
+
+* Berechnung von Binär in Hexadezimal
+* Bsp. aus dem Buch (2.5.4, Aufg. 3):
+* Dualzahl: 111110100001
+* Schritt 1: Aufteilen in 4er Blöcke -> 1111 1010 0001
+* Schritt 2: Jeden Block einzeln in Hexadezimal (über Dezimalzahl) umrechnen
+* 1111 -> 15 -> F
+* 1010 -> 10 -> A
+* 0001 -> 01 -> 1
+* Schritt 3: Zusammensetzen der Hexadezimalzahlen
+* Lösung: F A 1
+
+* Berechnung von Dezimalzahl in Dualzahl
+* Bsp. aus dem Buch (2.5.4, Aufg. 1): Dezimalzahl 78 in Dualzahl umwandeln
+* Variante 1: Teilen mit Rest -> Halbieren der vorherigen Werte, Rest -> Dualzahl
+* ![grafik](https://github.com/user-attachments/assets/06a14740-5518-4657-a404-1d194e05a11d)
+* Variante 2: Aufteilen in Zweierpotenzen (78)
+* Schritt 1: Ermitteln der größtmöglichen Dualzahl/Potenz -> 64 = 2^6 -> erste 1 (links) -> Vorstellung: 10000000...
+* Schritt 2: 
+* Ermitteln der nächsten Dualzahl, notieren der Dualzahl: 0 (128*0) 1 (64*1) 0 (32*0) 0 (16*0) 1 (8*1) 1 (4*1) 1 (2*1) 0 (1*0)
+* Ermitteln der Lösung/Probe: 64 + 8 + 4 + 2 = 78 -> 0100 1110
+
+## Elektrotechnische Grundlagen
+### Elektrische Arbeit (kWh)
+* W = P * t
+* Bsp. (Buch 2.3.5, Aufg. 4):
+* 75 PCs, t = 8 h, P = 300 W
+* Berechnung Elektrische Arbeit für 1 PC: 300 W * 8 h = 2400 Wh = 2,4 kWh
+* Berechnung aller PCs: 2,4 kWh * 75 = **180 kWh** -> Verbrauch pro Tag
+
+### Widerstand, Spannung, Stromstärke, Leistung
+* R = U / I
+* I = P / U
+* Bsp. (Buch 2.3.5, Aufg. 5): P = 2400 W, U = 230 V -> Frage: Reicht eine 10A Sicherung aus?
+* Berechnung Stromstärke: I = 2400 W / 230 V = 10,43 A -> Nein!
+
+### Logikgatter / Schaltalgebra
 
 
 

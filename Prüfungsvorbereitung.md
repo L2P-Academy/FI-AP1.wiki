@@ -636,13 +636,71 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * Datenübertragungsraten von USB-Anschlüssen anwenden/berechnen
 
 ## Industrie 4.0
+* ![grafik](https://github.com/user-attachments/assets/c0376987-6e05-4216-93bb-06a698e73807)
+
 ## Anwendungssysteme
+* Definition: Software, die für ein bestimmtes betriebliches Aufgabengebiet entwickelt wurde
+* -> beinhaltet die gesamte IT-Infrastruktur (Server, Datenbanken etc.)
+* Beispiele: 
+* WWS: Warenwirtschaftssystem 
+* CRM: Customer Relationship Management
+* ERP: Enterprise Resource Planning
+* SCM: Supply Chain Management
+
+### Wichtige Befehle (Shell, CMD)
+Windows:
+* tree -> Darstellung des Verzeichnisbaums
+* chkdsk -> "checkdisk", Prüfung eines Datenträgers
+* diskpart -> Partionierung von Datenträgern
+* del -> "delete", Löschen von Dateien & Ordnern
+* cd -> "change directory", aktuellen Pfad ändern zu...
+* shutdown -s -t 600 -> fährt das System nach einer vorgegebenen Zeit herunter 
+
+Linux:
+* pwd -> "print working directory", aktuelles Verzeichnis anzeigen
+* df -> zeigt den freien Speicherplatz gemounteter Systeme an
+* ls -> listet den Verzeichnisinhalt auf
+* rm -> "remove", Löschen von Dateien/Ordnern
+
 ## Prozessoren und Speicher
+Prozessor = Central Processing Unit (CPU)
+* Kern: Logische, physische Einheit zur Verarbeitung von Signalen/Daten
+* Thread: virtuelle Kerne, meist zur Übernahme paralleler Aufgaben verwendet
+* Mehrkernprozessor: mehrere Kerne in einem Prozessor
+* Mehrprozessorsystem: mehrere Prozessoren (meist auf einem Board), die voneinander unabhängig sind
+* Takt/Frequenz (in MHz oder GHz): Anzahl der Impulse/Schwingungen pro Sekunde
+* MHz = 1.000.000 Hz, GHz: 1.000.000.000 Hz
+
+Speicher -> RAM (Random Access Memory)
+* Unterschied SDR & DDR:
+* SDR: Single Data Rate
+* DDR: Double Data Rate -> bei steigender und fallender Taktflanke sind Daten übertragbar
+
+Beispielrechnung:
+* DDR4-3200 (Speichertakt 400 MHz, Prefetching-Faktor 8) -> Datenrate angegeben: 25,6 GB/s -> ist diese korrekt?
+* Formel (vorgegeben): Übertragungsrate = Speichertakt * PFF * Busbreite (in Bit) / 8
+* 400 * 8 * 64 / 8 = 25600 MB/s -> 25,6 GB/s
+* für die Prüfung: Hardware einschätzen nach Zweck
+
 ## Datenspeicherung und Ausfallsicherheit
+* RAID -> Redundant array of independent disks
+* Sammlung von unabhängigen Datenträgern/Festplatten, steigert die Ausfallsicherheit, flexible Anpassungsmöglichkeiten
+* besteht allgemein aus Festplatten & Raid-Controller
+* wird in verschiedene Level unterteilt, Kombinationen davon sind ebenfalls möglich
+* aktuelle/relevante RAID-Systeme: 0, 1 & 5 sowie 10
+* Abgrenzung zu Datensicherung/Backup:
+* RAID ist **keine** unabhängige Datensicherung -> kein externer Datenträger beteiligt
+* bei Spiegelung werden auch alle fehlerhaften Daten gespiegelt, darunter beschädigte Dateien, Viren, usw.
+* für weiterführende Informationen: https://de.wikipedia.org/wiki/RAID
+
 ## Künstliche Intelligenz – ChatGPT
+* GPT: generative Pre-trained Transformer
+* -> Sprachmodell (LLM - Large Language Model), basiert künstlichen neuronalen Netzen (KNN/ANN)
+* ChatGPT: Kann Fragen beantworten, Internetrecherchen durchführen, Bilder erstellen, Analysieren, Programmierung...
+* LLM: sehr großes Sprachmodell mit mehreren Milliarden Parametern
+* die Eingabe erfolgt über sogenannte Prompts (wie Befehlszeile)
 
 # Fachkompetenz Software
-
 ## Einordnung von Programmiersprachen
 ## Pseudo-Code
 ## Algorithmus

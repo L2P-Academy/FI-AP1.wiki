@@ -488,8 +488,10 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 | Hexadezimal    | Dual           | Dezimal        |
 | -------------- | -------------- | -------------- |
 | 0              | 0 0 0 0        | 00             |
-| 0              | 0 0 0 0        | 00             |
-| 0              | 0 0 0 0        | 00             |
+| 1              | 0 0 0 0        | 01             |
+| 2              | 0 0 0 0        | 02             |
+| 2              | 0 0 0 0        | 02             |
+
 
 ## Beratung zu Dateiformaten und Codes
 ## Einsatz von Cloud Computing

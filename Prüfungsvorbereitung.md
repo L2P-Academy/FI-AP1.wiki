@@ -553,8 +553,16 @@ Hinweis: OpenPGP gilt als sog. hybrides Verfahren, d.h. es verwendet sowohl symm
 * Bsp. (Buch 2.3.5, Aufg. 5): P = 2400 W, U = 230 V -> Frage: Reicht eine 10A Sicherung aus?
 * Berechnung Stromstärke: I = 2400 W / 230 V = 10,43 A -> Nein!
 
-### Logikgatter / Schaltalgebra
+### Logikgatter
+* AND (beide Eingänge 1 -> 1)
+* NAND (Negation von AND, umgekehrte Ausgabe)
+* OR (mind. 1 Eingang 1 -> 1)
+* NOR (Negation von OR)
+* XOR (beide Eingänge unterschiedlich)
+* NOT (Inverter/kehrt Signale um)
 
+### Schaltalgebra
+* 
 
 
 ## Beratung zu Dateiformaten und Codes

@@ -935,10 +935,41 @@ Beispiel für XML:
 
 * Primärschlüssel (PK): pro Tabelle einmalig, normalerweise fortlaufender Index, kann aber auch zusammengesetzt sein (aus mehreren Attributen)
 * Fremdschlüssel (FK): kann pro Tabelle mehrfach vorkommen, ist der Primärschlüssel einer fremden Tabelle -> stellt eine Relation her
-* Sekundärschlüssel (SK): eine Art "Fremdschlüssel" -> **keine direkte Beziehung** zu einer anderen Tabelle, ist ein/e zusätzliche/s Attribut/Spalte, welches für Performance-Zwecke erstellt wird (z.B. bei Registrierungen E-Mail-Adresse)
+* Sekundärschlüssel (SK): eine Art "Fremdschlüssel" -> **keine direkte Beziehung** zu einer anderen Tabelle, ist ein/e zusätzliche/s Attribut/Spalte, welches für Performance-Zwecke erstellt wird (z.B. bei Registrierungen: E-Mail-Adresse, zur Sortierung z.B. Ländercodes (DE, EN, US, RU...))
 
 ## Softwareentwicklungsprozess
+* ![grafik](https://github.com/user-attachments/assets/2564a147-5288-42d5-91a8-cf525fc7544f)
+* Quellcode: Sammlung logischer Ausdrücke
+* Compiler: **Übersetzer** -> Logische Ausdrücke in Abstrakte Objekte bzw. Maschinencode, Bytecode etc. umwandeln -> für den Prozessor verständlich machen
+* Objektcode: Abstrake Darstellung von Quellcode in Objekten
+* Ausführbares Programm: auch Executable (.exe) genannt -> eigenständige Anwendung ("Standalone")
+* Linker: verbindet ("linkt") Programm mit Bibliotheken, z.B. moduleinfo o.ä.
+* Bibliotheken (Library): Sammlung von Quellcode/Klassen zu einem bestimmten Zweck, z.B. Schnittstellen/APIs, aber auch Standard-Bibliotheken (Math, Util, Matplotlib)
+
+## Schlüsselwörter in der Programmierung:
+* Zugriffs- & Rückgabeparameter:
+* private: klassenweite Sichtbarkeit einer Variable, Methode etc.
+* public: paketweite Sichtbarkeit --
+* protected: strenger als private - nur lokal sichtbar, Variablen meistens nicht änderbar
+* static (Java-bezogen): statische Variablen -> gehört genau zu einer Klasse, kann aber nicht instanziiert werden (objektunabhängig)
+* final: unveränderbar, unabhängig von äußeren Zugriffen
+* void: ohne Rückgabewert (Funktion gibt keinen Wert / kein return zurück)
+
+* Bezeichner für Vererbung, Interfaces usw.
+* extends -> Vererbung - Bsp.: public class Triangle **extends** Shape {} -> Elternklasse: Shape, Kindklasse: Triangle -> Attribute, Methoden usw.
+* implements -> Interface - kombinierbar mit extends (z.B. public class Triangle extends Shape implements AreaCalculator -> Funktionalitäten, Methoden
+*            -> erweitert die Funktionen einer Klasse um Attribute, Methoden, Eigenschaften allg...
+* Vererbung funktioniert immer nur einmalig (von einer Klasse zur anderen - erweitert eine Klasse um eine weitere)
+* Interfaces kann man (fast) unbegrenzt hinzufügen, um die Funktionen einer Klasse zu erweitern
+* **E**xtends -> **E**lternklasse, **I**mplements -> **I**nterface
+
 ## Fehlersuche (Debugging)
+* Bug: 
+* Geschichte - 1940er Jahre - in einem der ersten Rechner hat sich eine Motte verfangen -> sorgte für eine Fehlfunktion, engl. Bug = dt. Käfer
+* seitdem -> Bug ist ein Fehler jeglicher Form bzw. Fehlfunktion im Programm
+* Debugger: ein Werkzeug/Tool zum Entfernen von Fehlfunktionen, heute in der Softwareentwicklung essenziell für Fehlersuche
+* Debugging: zeilenweise/manuelle Ausführen von Code -> Variablenbelegungen, Methodenaufrufe usw.
+* Breakpoint: selbst gesetzter Haltepunkt -> Markierung im Code für den Compiler, an dieser Stelle/Zeile zu stoppen (wenn möglich), können mit Bedingungen versehen werden
 
 # Fachkompetenz Netzwerke
 

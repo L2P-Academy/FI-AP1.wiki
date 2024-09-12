@@ -884,12 +884,58 @@ Beispiel für XML:
 </html> ** -> Ende des HTML-Dokuments **
 
 ## UML-Klassendiagramm
+* UML steht für: Unified Modelling Language
+* ![grafik](https://github.com/user-attachments/assets/4359ad54-5775-44fb-87fb-4214e67c8b68)
+* Aufbau der Klasse: Klassenname, Attribute (Variablen), Methoden/Funktionen
+* Beziehungen zwischen Klassen werden dargestellt -> Notation 1, 0, *
+* ![grafik](https://github.com/user-attachments/assets/c348131b-2399-428c-be91-73e00ea24887)
+
 ## UML-Use-Case-Diagramm
+* Use-Case: Unterteilt in User (Strichmännchen), Use-Cases: Mögliche Benutzererfahrung, Notationen von 0...* bzw. 1
+* Durchgezogene Linie: Bezug zum User (von Use-Case zum Anwender bzw. umgekehrt)
+* gestrichelte Pfeile: Verbindungen zwischen Use-Cases, ggf. mit Bedingung
+* ![grafik](https://github.com/user-attachments/assets/155e0d0f-8c2c-47d5-a9ef-ea7336e4de05)
+* Beispiel aus den Übungen:
+* ![grafik](https://github.com/user-attachments/assets/9d896921-23db-45b6-bdb0-c12b62169871)
+
 ## Programmablaufplan – Refactoring
-## Einordnung Datenbankaspekte
-## Entity-Relationship-Diagramm
+* Refactoring: flächendeckende Veränderung von Abläufen/Code
+* Programmablaufplan (PAP): Muster für den optimalen Programmablauf
+* -> Prüfung: Optimieren bestehender PAP
+* Ausgangslage:
+* ![grafik](https://github.com/user-attachments/assets/fa8f3b56-53fa-489c-a93c-120d9a60da43)
+* Lösung:
+* ![grafik](https://github.com/user-attachments/assets/589b663e-eb3f-498f-9852-6bbc6324668e)
+
+## Einordnung Datenbankmodelle
+* Prüfung: Einordnen, Beschreiben und Vergleichen von Modellen
+* Eigenschaften:
+* generische Datenstruktur (= Modell), generische Operatoren (Querys bzw. vorgefertigte Befehle), Integritätsbedingungen (eindeutige Bestimmung von Attributen, darunter Normalformen)
+* ACID-Prinzip muss eingehalten werden (Transaktionsprinzip)
+
+* Modelle:
+* Relational
+* Objektrelational
+* Objektorientiert
+* Netzwerk
+* Hierarchisch
+* Graph
+* Dokumentenorientiert
+* https://de.wikipedia.org/wiki/Datenbankmodell
 
 ## SQL-Abfragen
+* -> siehe Dokument DB_Modelle.docx & Grundlagen_Datenbanken_DBMS.docx (Befehle) & Transaktionen_ACID.docx (Ordner Software/Datenbanken)
+
+## Entity-Relationship-Diagramm (ERD)
+* ![grafik](https://github.com/user-attachments/assets/b78c8e81-a2e7-4f0d-8910-1cabd80a2200)
+* Erläuterung:
+* Ovale: Attribute -> Unterstrichen = Primärschlüssel
+* Rechtecke: Entitäten
+* Rauten: Relationen
+
+* Primärschlüssel (PK): pro Tabelle einmalig, normalerweise fortlaufender Index, kann aber auch zusammengesetzt sein (aus mehreren Attributen)
+* Fremdschlüssel (FK): kann pro Tabelle mehrfach vorkommen, ist der Primärschlüssel einer fremden Tabelle -> stellt eine Relation her
+* Sekundärschlüssel (SK): eine Art "Fremdschlüssel" -> **keine direkte Beziehung** zu einer anderen Tabelle, ist ein/e zusätzliche/s Attribut/Spalte, welches für Performance-Zwecke erstellt wird (z.B. bei Registrierungen E-Mail-Adresse)
 
 ## Softwareentwicklungsprozess
 ## Fehlersuche (Debugging)

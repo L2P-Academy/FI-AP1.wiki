@@ -702,6 +702,14 @@ Beispielrechnung:
 
 # Fachkompetenz Software
 ## Einordnung von Programmiersprachen
+* Nicht alle "Sprachen" sind auch richtige Programmiersprachen
+
+| Niedere Sprachen | Höhere Sprachen | Beschreibende Sprachen |
+| ---------------- | --------------- | ---------------------- |
+| Assembler        |                 |                        |
+| Binärsprache     |                 |                        |
+| Maschinencode    |                 |                        |
+ 
 ## Pseudo-Code
 ## Algorithmus
 ## HTML und XML

@@ -818,10 +818,10 @@ PROGRAMMENDE
 
 -> erwartete Ausgabe: Liste mit Wahr oder Falsch (keine Zahlen!)
 
-## HTML und XML
+## XML
 
 Beispiel für XML:
-<?xml version="1.0" encoding="utf-8"?> ** -> Kennzeichnung der Datei als XML-Datei**
+<?xml version="1.0" encoding="utf-8"?> ** -> Kennzeichnung der Datei als XML-Datei, Codierung in UTF-8**
 <!-- Hole Layout von Android --> ** Kommentar / Info **
 <androidx.drawerlayout.widget.DrawerLayout ** -> Start einer Node **
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -829,17 +829,59 @@ Beispiel für XML:
     xmlns:tools="http://schemas.android.com/tools"
 <!DOCTYPE kundendaten SYSTEM "kunden.csv"> ** Verweis auf eine externe Datei **
 <adresse> ** -> Start einer Node **
-<name> Chewbacca </name>
-<strasse> Sternenstraße </strasse>
-<plz> 12345 </plz>
-<wohnorte> 
-<wohnort> Titan </wohnort>
-<wohnort> Titan </wohnort>
-
-</wohnorte>
+<name> Chewbacca </name> ** Datenelement **
+<strasse> Sternenstraße </strasse> ** Datenelement **
+<hausnr> 1337 </hausnr> ** Datenelement **
+<plz> 12345 </plz> ** Datenelement **
+<wohnorte> ** -> Start einer Node **
+    <wohnort> Titan </wohnort> ** -> Wiederholungselement**
+    <wohnort> Erde </wohnort> ** -> Wiederholungselement**
+    <wohnort> Mond </wohnort> ** -> Wiederholungselement**
+</wohnorte> ** -> Ende einer Node **
 </adresse>  ** -> Ende einer Node **
 </androidx.drawerlayout.widget.DrawerLayout> ** -> Ende einer Node **
 
+## HTML
+<!DOCTYPE html> -> ** Definition als HTML-Datei **
+<html> ** -> Beginn des HTML-Dokuments **
+<head> ** Beginn des Header-Bereichs, "Kopf" mit Metadaten, z.B. Titel, Skalierung, Auflösung **
+    <meta charset="UTF-8"> -> ** Codierung in UTF-8 **
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine erste Webseite</title> ** Webseitentitel **
+</head> ** -> Ende des Headers **
+<body> ** -> Beginn des Bodys, Hauptteil / eigentlicher Inhalt der Seite **
+    <header> ** -> Beginn Header für den Hauptteil**
+        <h1>Willkommen auf meiner Webseite!</h1>
+    </header> ** -> Ende Header für den Hauptteil**
+    
+    <nav> ** -> Beginn der Navigationsleiste **
+        <ul> ** -> Unsortierte Liste, Listenelemente Start **
+            <li><a href="#about">Über mich</a></li> ** -> Listenelement mit einem Link zu "Über mich" **
+            <li><a href="#projects">Projekte</a></li> -> Listenelement mit einem Link zu "Projekte" **
+            <li><a href="#contact">Kontakt</a></li> -> Listenelement mit einem Link zu "Kontakt" **
+        </ul> ** -> Listenelemente Ende **
+    </nav>  ** -> Ende der Navigationsleiste **
+
+    <section id="about"> ** -> Sektion / Bereich, erreichbar über den Link #about **
+        <h2>Über mich</h2> ** -> Überschrift der 2. Ebene **
+        <p>Hallo! Ich bin ein Webentwickler, der sich für moderne Technologien begeistert. In meiner Freizeit arbeite ich an verschiedenen Projekten und lerne immer neue Dinge.</p>  ** -> Beschreibung **
+    </section>
+
+    <section id="projects"> ** -> Sektion / Bereich, erreichbar über den Link #projects **
+        <h2>Projekte</h2> ** -> Überschrift der 2. Ebene **
+        <ul>
+            <li>Projekt 1: Eine einfache Website</li>
+            <li>Projekt 2: Ein kleines JavaScript-Spiel</li>
+            <li>Projekt 3: Eine ToDo-App mit React</li>
+        </ul>
+    </section>
+
+    <footer id="contact"> ** Fußzeile / Kontaktinformationen am Ende der Seite**
+        <h2>Kontakt</h2>
+        <p>Du kannst mich per E-Mail erreichen: <a href="mailto:email@example.com">email@example.com</a></p>
+    </footer>
+</body> ** -> Ende des Hauptteils **
+</html> ** -> Ende des HTML-Dokuments **
 
 ## UML-Klassendiagramm
 ## UML-Use-Case-Diagramm

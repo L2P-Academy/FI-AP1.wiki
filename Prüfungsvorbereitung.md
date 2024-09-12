@@ -704,15 +704,143 @@ Beispielrechnung:
 ## Einordnung von Programmiersprachen
 * Nicht alle "Sprachen" sind auch richtige Programmiersprachen
 
-| Niedere Sprachen | Höhere Sprachen | Beschreibende Sprachen |
-| ---------------- | --------------- | ---------------------- |
-| Assembler        |                 |                        |
-| Binärsprache     |                 |                        |
-| Maschinencode    |                 |                        |
+* Eigenschaft höherer / "richtiger" Programmiersprachen: 
+* selbständige Ausführung / Plattformunabhängigkeit = Portabilität
+* höhere Abstraktionsebene (z.B. "Denken in Objekten")
+* hohe Lesbarkeit (englische Sprache, realitätsnah)
+* bieten viele Anpassungsmöglichkeiten (APIs, Frameworks, Bibliotheken, Klassen, etc.)
+* Wiederverwendbarkeit & Modularität (Methoden/Funktionen, Packages...)
+* Starke Typisierung (Einteilung in Datentypen, z.B. int, String, float,...)
+* Automatische Optimierung (Speicherverwaltung, Compilerwarnungen...)
+* arbeiten mit Entwicklungsumgebungen (IDEs)
+
+| Niedere Sprachen | Höhere Sprachen | Beschreibende "Sprachen" | Skriptsprachen         |
+| ---------------- | --------------- | ------------------------ | ---------------------- |
+| Assembler        | Python          | SQL                      | Javascript (Typescript)|
+| Binärsprache     | Java            | HTML, XML                | Shell/Bash             |
+| Maschinencode    | C/C#/C++        | CSS                      | PHP                    |
+
+### Paradigmen in der Programmierung
+* Imperativ
+* -> Strukturiert
+* -> Prozedural
+* -> Modular
+* Deklarativ
+* -> Funktional
+* -> Logisch
+* -> Constraint
+* Objektorientiert
+* Generativ
+* Multiparadigmatisch (mehrere der oben genannten)
  
 ## Pseudo-Code
+* stark vereinfachter Code in möglichst leichter/deutscher Sprache
+* vermeiden von "echten" Schlüsselwörtern, wie z.B. if, else, for, class...
+* gibt es in verschiedenen Formen -> Pascal-Stil, Java-Stil, C-Stil... -> angelehnt an reale Programmiersprache
+
+### Pascal-Stil (mit englischen Keywords)
+* ![grafik](https://github.com/user-attachments/assets/ec0acd7d-61cc-47e7-8d71-30f9fe48da13)
+* -> in der Prüfung: alles auf Deutsch!
+
+### Beispiele für Pseudocode
+* Echter Code:
+* ![grafik](https://github.com/user-attachments/assets/203ee112-a097-46c4-8af5-44c42f5acf9a)
+* Pseudocode:
+* Methodendeklaration mit Pfad-Parameter und Rückgabewert JLabel
+     * FESTLEGEN Variable ALS Typ ImageIcon und übergebe den Pfad-Parameter
+     * FESTLEGEN Variable ALS Typ Image, befülle diese mit einem skalierten Bild aus dem Pfad (250x250px)
+     * gib das neu erstellte Bild in einem JLabel zurück
+* ![grafik](https://github.com/user-attachments/assets/be6728a0-f34b-4b23-b5d4-2769c3716031)
+* WENN Zahl GLEICH 1 DANN
+* Text erweitern mit ... (Anweisung)
+* SONST 
+* Text erweitern mit ... (Anweisung)
+* FÜR STARTWERT 0 BIS ENDWERT Listenlänge MIT SCHRITTWEITE 1
+* WENN STARTWERT GLEICH Listenlänge - 1 DANN
+* Text erweitern mit ... (Anweisung)
+* SONST
+* Text erweitern mit ... (Anweisung)
+
 ## Algorithmus
+* endliche Abfolge von Anweisungen und Schritten, die zur Lösung eines bestimmten Problems führen
+* Eindeutigkeit (Determinismus): klare Definition & Struktur, keine mehrdeutigen Ergebnisse
+* Endlichkeit (Terminierung): muss nach einer festgelegten Anzahl an Schritten beendet sein
+* Eingabe: definierte Menge, z.B. Zahlen, Text usw.
+* Ausgabe: Ergebnis der Berechnung
+* Effektivität/Effizienz: so einfach wie möglich, so komplex wie nötig
+
+Beispiele:
+* Suchalgorithmus (z.B. Suche nach bestimmten Kriterien, Daten usw.)
+* Sortieralgorithmus (Reihenfolge festlegen nach bestimmten Kriterien -> Bubble-Sort-Algorithmus, Quicksort...)
+* Rechenalgorithmus (Rechnen, Zählen/Summe, Differenz, größte/kleinste gemeinsame Teiler...)
+
+Beispiel (1):
+* Feststellen, ob eine Zahl gerade oder ungerade ist:
+1. Eingabe: Zahl n
+2. Teile Zahl durch 2, prüfe Rest
+3. Wenn Rest 0, dann Zahl gerade
+4. Wenn Rest nicht 0 (bzw. Rest 1), dann Zahl ungerade
+5. Ausgabe: "Gerade" oder "Ungerade"
+
+Umschreiben in Pseudocode:
+PROGRAMMSTART
+    FESTLEGEN zahl ALS Ganzzahl (1.)
+
+    WENN zahl mod 2 == 0 DANN
+        AUSGABE: "Gerade"
+    ENDE WENN
+    SONST
+        AUSGABE: "Ungerade"
+    ENDE SONST
+PROGRAMMENDE
+
+Beispiel (2):
+* Statt einer Zahl soll eine Liste von 10 Zahlen geprüft werden -> Ausgabe von Listen mit "Gerade" oder "Ungerade":
+
+PROGRAMMSTART
+   FESTLEGEN zahlenListe ALS Array
+   FESTLEGEN listenLänge ALS Ganzzahl
+   FESTLEGEN istGerade ALS Wahrheitswert
+
+   listenLänge := zahlenListe.holeLänge
+
+   FÜR 1 bis listenLänge MIT SCHRITTWEITE 1
+   WENN zahl mod 2 == 0 DANN
+        istGerade = Wahr
+        AUSGABE: istGerade
+   ENDE WENN
+   SONST
+        istGerade = Falsch
+        AUSGABE: istGerade
+   ENDE SONST
+   ENDE FÜR
+PROGRAMMENDE
+
+-> erwartete Ausgabe: Liste mit Wahr oder Falsch (keine Zahlen!)
+
 ## HTML und XML
+
+Beispiel für XML:
+<?xml version="1.0" encoding="utf-8"?> ** -> Kennzeichnung der Datei als XML-Datei**
+<!-- Hole Layout von Android --> ** Kommentar / Info **
+<androidx.drawerlayout.widget.DrawerLayout ** -> Start einer Node **
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+<!DOCTYPE kundendaten SYSTEM "kunden.csv"> ** Verweis auf eine externe Datei **
+<adresse> ** -> Start einer Node **
+<name> Chewbacca </name>
+<strasse> Sternenstraße </strasse>
+<plz> 12345 </plz>
+<wohnorte> 
+<wohnort> Titan </wohnort>
+<wohnort> Titan </wohnort>
+
+</wohnorte>
+</adresse>  ** -> Ende einer Node **
+</androidx.drawerlayout.widget.DrawerLayout> ** -> Ende einer Node **
+
+
 ## UML-Klassendiagramm
 ## UML-Use-Case-Diagramm
 ## Programmablaufplan – Refactoring

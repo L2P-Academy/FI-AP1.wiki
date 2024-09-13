@@ -1040,7 +1040,20 @@ Beispiel für XML:
 * gegebene Informationen: Netzwerkadresse - 192.168.1.0/24, Anzahl der gewünschten Subnetze: 4
 * Frage 1: Reicht die Anzahl der Bits für 4 Subnetze aus?
 * -> zwei zusätzliche Bits notwendig (2^2 = 4)
-* Subnetzmaske: 255.255.255.192 (192 -> 2 Bits -> 
+* Subnetzmaske: 255.255.255.192
+* Erklärung/Berechnung von Subnetzmasken (binär)
+* Subnetzmaske /24 -> 255.255.255.0
+* 255 = 1111 1111 (je 8 Bit)
+* 255 = 1111 1111
+* 255 = 1111 1111
+* 0 = **00**00 0000 -> _**0 Bit**_
+
+* Erweiterung Subnetzmaske auf /26 -> die ersten 2 Bits auf 1 setzen (vom letzten Oktett)
+* 255 = 1111 1111 (je 8 Bit)
+* 255 = 1111 1111
+* 255 = 1111 1111
+* 192 = **11**00 0000 -> _**2 Bit**_ -> (2*7 + 2*6 = 128 + 64) 
+
 
 
 ## Internet Protokoll Version 6

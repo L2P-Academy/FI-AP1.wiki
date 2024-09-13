@@ -972,7 +972,7 @@ Beispiel für XML:
 * Breakpoint: selbst gesetzter Haltepunkt -> Markierung im Code für den Compiler, an dieser Stelle/Zeile zu stoppen (wenn möglich), können mit Bedingungen versehen werden
 
 # Fachkompetenz Netzwerke
-## OSI-Modell, TCP/IP-Modell
+## OSI-Modell
 * OSI = Open System Interconnection
 * 7 Schichten, "Netzwerkmodell", klare Schnittstellen
 * Eselsbrücke: „Alle Priester saufen Tequila nach der Predigt“ - "All People seem to need Data Processing"
@@ -986,9 +986,18 @@ Beispiel für XML:
 
 ## Protokolle
 * Layer 7, 6, 5: HTTPS, HTTP, DNS, SFTP, FTP, LDAP
-* Layer 4:
-* Layer 4:
+* Layer 4: TCP/UDP
+* Layer 3: IP, IPsec
+* Layer 2: IEEE 802.3 Ethernet, IEEE 802.11 WLAN, Token Ring
+* Layer 1: Token Ring
+* https://de.wikipedia.org/wiki/OSI-Modell
 
+## TCP/IP-Modell
+* besteht aus 4 Schichten
+* für Kommunikation im Netzwerk zuständig
+* Anwendungsschicht (HTTPS, IMAP), Transportschicht (TCP, UDP), Internetschicht (IPv4, IPv6, ICMP), Netzzugangsschicht (WLAN, DSL)
+* verwendet Protokolle TCP und IP
+* DNS, SMTP, IMAP, POP3, TCP, UDP, Telnet
 
 ## Wireless Local Area Network (WLAN)
 ## Gebäudeverkabelung

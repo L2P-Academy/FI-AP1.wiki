@@ -1052,7 +1052,7 @@ Beispiel für XML:
 * 255 = 1111 1111 (je 8 Bit)
 * 255 = 1111 1111
 * 255 = 1111 1111
-* 192 = **11**00 0000 -> _**2 Bit**_ -> (2*7 + 2*6 = 128 + 64) 
+* 192 = **11**00 0000 -> _**2 Bit**_ -> (2^7 + 2^6 = 128 + 64) 
 
 * Subnetzgröße, Subnetzmaske, Subnetz-Adressen
 * Subnetzgröße = berechnet sich aus den verbliebenen Bits (6 Bits = 2^6 = 64 IP-Adressen - 2 reservierte Adressen = **62 übrige IPs** / Hosts)

@@ -1070,13 +1070,20 @@ Beispiel für XML:
 * Genauere Erklärung zum Thema Broadcasting:
 * https://www.placetel.de/ratgeber/broadcast
 
-## Internet Protokoll Version 6
+## Internet Protokoll Version 6 (IPv6)
+* besteht statt Dezimalzahlen aus Hexadezimalzahlen
+* Blöcke heißen nicht Oktetten sondern Hextetten oder Sekstetten
+* besteht aus 128-Bit, die in 8 Sekstetten aufgeteilt
+* Trennung der Blöcke erfolgt nicht mit . sondern mit :
+* Beispiel: 0008:2001:3737:0000:f000:c0b0:0001:0020 (ungekürzt!)
+* Verkürzt: 8:2001:3737::f000:c0b0:1:20
+
+
 ## Netzwerkverkabelung – Kupferkabel
+
 ## Fehlersuche im Netzwerk
 * Im Netzwerk können Fehler in den IP-Konfigurationen auftreten
-* 
-
-
+* ![grafik](https://github.com/user-attachments/assets/8634e85a-d4ed-4d0f-a65a-88d578b90c33)
 
 ## Fernwartung
 

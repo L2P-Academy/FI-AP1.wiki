@@ -1026,7 +1026,21 @@ Beispiel für XML:
 * Stockwerksverkabelung, Sekundärverkabelung -> LwL oder Kupferkabel
 * Etagenverkabelung, Tertiärverkabelung -> Kupferkabel
 
-## Konfiguration von IP-Adressen
+## Konfiguration von IP-Adressen (IPv4)
+### Subnetting - Allgemein
+* wörtlich "Unternetze" -> Aufteilen eines großen Netzwerks in kleinere/effizientere Subnetzwerke
+* Nutzen: bessere Verwaltung/Sicherheit von IP-Adressen und Geräten
+* IPv4: 4 Oktette (0.0.0.0) -> 32 Bit
+* IP-Adresse allg.: Netzwerkanteil (Welches Netzwerk?) + Hostanteil (lokale Adresszuweisung)
+* Subnetzmaske: analog zu IP (32 Bit) -> Aufteilung der IP-Adresse (Netzwerk/Host)
+*               Beispiel: 255.255.255.0 -> erste 24 Bit bilden den Netzwerkanteil, restliche 8 Bit den Hostanteil
+* CIDR-Notation: 192.168.1.0**/24** -> Anzahl der Bits, die den Netzwerkanteil bilden
+
+### Subnetting - Berechnung
+* gegebene Informationen: Netzwerkadresse - 192.168.1.0/24, Anzahl der gewünschten Subnetze: 4
+* Frage 1: Reicht die Anzahl der Bits für 4 Subnetze aus?
+* -> zwei zusätzliche Bits notwendig (2^2 = 4)
+* Subnetzmaske: 255.255.255.192 (192 -> 2 Bits -> 
 
 
 ## Internet Protokoll Version 6

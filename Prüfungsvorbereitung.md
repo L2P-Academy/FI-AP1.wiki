@@ -997,11 +997,38 @@ Beispiel für XML:
 * für Kommunikation im Netzwerk zuständig
 * Anwendungsschicht (HTTPS, IMAP), Transportschicht (TCP, UDP), Internetschicht (IPv4, IPv6, ICMP), Netzzugangsschicht (WLAN, DSL)
 * verwendet Protokolle TCP und IP
-* DNS, SMTP, IMAP, POP3, TCP, UDP, Telnet
+* DNS, SMTP, IMAP, POP3, TCP, UDP, Telnet, SSH, HTTPS, NFS, ICMP, DHCP
 
 ## Wireless Local Area Network (WLAN)
-## Gebäudeverkabelung
+* Verschlüsselungsmethoden: WPA2/WPA3 -> basiert AES
+
+### Switch: erhält Informationen über Ports, MAC-Adressen etc.
+* Funktion: verbindet Geräte miteinander (arbeitet auf Schicht 2, Sicherung/Data Link - OSI), leitet Netzwerkverkehr/Pakete gezielt um/weiter
+* Einsatzbereich: lokale Netzwerke
+
+### Router: 
+* Funktion: leitet Datenpakete zwischen Netzwerken weiter (z.B. LAN/Internet), bestimmt den besten Weg, Kanal, basierend auf IP-Adresse und Routing-Tabellen (arbeitet auf Schicht 3, Vermittlung/Network - OSI)
+* Einsatzbereich: WANs
+
+* Zusammenfassung:
+*
+| **Kriterium**          | **Switch**                                   | **Router**                                    |
+|------------------------|----------------------------------------------|-----------------------------------------------|
+| **OSI-Schicht**        | Schicht 2 (Sicherungsschicht)                | Schicht 3 (Netzwerkschicht)                   |
+| **Adressierung **      | **MAC-Adressen** (physische Adressen)        | **IP-Adressen** (logische Adressen)           |
+| **Aufgabe**            | Geräterverbindung im Netzwerk (LAN)          | Verbindet Netzwerke und ermöglicht Internetzugang |
+| **Datenweiterleitung** | Sendet Datenpakete basierend auf MAC-Adresse | Leitet Daten zwischen Netzwerken basierend auf der IP-Adresse |
+| **Verwendung**         | In **LANs** (z.B. Heim- oder Büronetzwerke)  | In **WANs** und für Internetverbindungen      |
+| **Beispiel**           | Verbindet mehrere Computer in einem Büro     | Verbindet ein Heimnetzwerk mit dem Internet   |
+
+## Gebäudeverkabelung & Übertragungsmedien
+* Campusverkabelung, Primärverkabelung -> LwL (LichtwellenLeiter)
+* Stockwerksverkabelung, Sekundärverkabelung -> LwL oder Kupferkabel
+* Etagenverkabelung, Tertiärverkabelung -> Kupferkabel
+
 ## Konfiguration von IP-Adressen
+
+
 ## Internet Protokoll Version 6
 ## Netzwerkverkabelung – Kupferkabel
 ## Fehlersuche im Netzwerk

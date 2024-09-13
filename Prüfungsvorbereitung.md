@@ -1075,9 +1075,10 @@ Beispiel für XML:
 * Blöcke heißen nicht Oktetten sondern Hextetten oder Sekstetten
 * besteht aus 128-Bit, die in 8 Sekstetten aufgeteilt
 * Trennung der Blöcke erfolgt nicht mit . sondern mit :
-* Beispiel: 0008:2001:3737:0000:f000:c0b0:0001:0020 (ungekürzt!)
+* Beispiel (ungekürzt): 0008:2001:3737:0000:f000:c0b0:0001:0020 
 * Verkürzt: 8:2001:3737::f000:c0b0:1:20
-
+* Beispiel (gekürzt): fe80:123:74:2000::
+* Verlängert: fe80:0123:0074:2000:0000:0000:0000:0000
 
 ## Netzwerkverkabelung – Kupferkabel
 

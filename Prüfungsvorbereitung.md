@@ -1067,11 +1067,17 @@ Beispiel für XML:
 | 3       | 192.168.1.128/26  | 192.168.1.129       | 192.168.1.190        | 192.168.1.191       |
 | 4       | 192.168.1.192/26  | 192.168.1.193       | 192.168.1.254        | 192.168.1.255       |
 
-
+* Genauere Erklärung zum Thema Broadcasting:
+* https://www.placetel.de/ratgeber/broadcast
 
 ## Internet Protokoll Version 6
 ## Netzwerkverkabelung – Kupferkabel
 ## Fehlersuche im Netzwerk
+* Im Netzwerk können Fehler in den IP-Konfigurationen auftreten
+* 
+
+
+
 ## Fernwartung
 
 # Fachkompetenz Arbeits- und Geschäftsprozesse

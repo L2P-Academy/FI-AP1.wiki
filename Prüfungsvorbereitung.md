@@ -1054,6 +1054,19 @@ Beispiel für XML:
 * 255 = 1111 1111
 * 192 = **11**00 0000 -> _**2 Bit**_ -> (2*7 + 2*6 = 128 + 64) 
 
+* Subnetzgröße, Subnetzmaske, Subnetz-Adressen
+* Subnetzgröße = berechnet sich aus den verbliebenen Bits (6 Bits = 2^6 = 64 IP-Adressen - 2 reservierte Adressen = **62 übrige IPs** / Hosts)
+* Zusammengefasst: 62 (Hosts) + 1 (Broadcast) + 1 (Netzwerk) = 64 -> Gesamtgröße des jeweiligen Netzwerks
+* Reservierte Adressen: Netzwerkadresse & Broadcast
+* Übersicht/Zuteilung der Subnetze, Netzwerkadressen und Hostadressen
+
+| Subnetz | Netzwerkadresse   | Erste Hostadresse   | Letzte Hostadresse   | Broadcastadresse    |
+|---------|-------------------|---------------------|----------------------|---------------------|
+| 1       | 192.168.1.0/26    | 192.168.1.1         | 192.168.1.62         | 192.168.1.63        |
+| 2       | 192.168.1.64/26   | 192.168.1.65        | 192.168.1.126        | 192.168.1.127       |
+| 3       | 192.168.1.128/26  | 192.168.1.129       | 192.168.1.190        | 192.168.1.191       |
+| 4       | 192.168.1.192/26  | 192.168.1.193       | 192.168.1.254        | 192.168.1.255       |
+
 
 
 ## Internet Protokoll Version 6

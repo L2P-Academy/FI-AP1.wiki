@@ -1,5 +1,5 @@
 --- Disclaimer ---
-Die Grafiken sind nicht ausschließlich selbst erstellt und dienen Bildungszwecken. Es liegt Diebstahl geistigen Eigentums vor, teilweise handelt es sich um Screenshots aus Prüfungsvorbereitungsbüchern, welche zu Erklärungszwecken verwendet werden. Die Rechte der jeweiligen Urheber sind davon unberührt. Bei Fragen oder Problemen wenden Sie sich bitte umgehend an info@l2p-academy.com
+Die Grafiken sind nicht ausschließlich selbst erstellt und dienen Bildungszwecken. Es liegt kein Diebstahl geistigen Eigentums vor, teilweise handelt es sich um Screenshots aus Prüfungsvorbereitungsbüchern, welche zu Erklärungszwecken verwendet werden. Die Rechte der jeweiligen Urheber sind davon unberührt. Bei Fragen oder Problemen wenden Sie sich bitte umgehend an info@l2p-academy.com
 
 # Fachkompetenz Projektmanagement
 
